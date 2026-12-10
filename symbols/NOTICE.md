@@ -43,7 +43,8 @@ license:
 > (arasaac.org). License: CC BY-NC-SA 4.0
 > (https://creativecommons.org/licenses/by-nc-sa/4.0/).
 
-A short credit linking to this notice is shown in the app's caregiver edit
-mode (see `src/ui/App.tsx`), so caregivers can always reach this full
-four-element attribution from wherever the app itself is distributed and
-used — not just from this file.
+The app's caregiver edit mode shows "Symbols by Sergio Palao / ARASAAC (Gov.
+of Aragón), CC BY-NC-SA 4.0", with "ARASAAC" linking to https://arasaac.org
+and "CC BY-NC-SA 4.0" linking to the licence. That line names the author,
+owner, origin and licence. This file carries the same attribution in full
+for anyone who receives the assets from the repo or a build.
