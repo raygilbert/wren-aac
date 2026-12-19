@@ -54,8 +54,9 @@ already permitted by that adjacent license.
 ## Required attribution
 
 The OFL requires the upstream copyright notice be retained (see the two
-`*-OFL.txt` files). No user-facing credit in the running application is
-required by the OFL — but Wren surfaces a short credit in caregiver edit
-mode alongside the existing ARASAAC symbol attribution, so caregivers can
-reach both this notice and the two upstream OFL files from wherever the
-app itself is distributed and used.
+`*-OFL.txt` files). It does not require a credit inside the running
+application, and Wren does not show one: the Credits section in caregiver
+edit mode lists the ARASAAC symbols and the Wren character art only. This
+notice and both OFL files ship in every build, next to the font files, so
+anyone who receives the fonts from the repo or a published build receives
+the notice with them.
